@@ -69,7 +69,7 @@ export default function Courses() {
             <span>◷ ₹30,000</span>
           </div>
 
-          <Link href="/courses/nextjs" className="details-link">
+          <Link href="/courses/next" className="details-link">
             View Details →
           </Link>
 
