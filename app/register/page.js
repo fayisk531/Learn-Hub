@@ -46,7 +46,7 @@ export default function Register() {
 
     alert("Registration successful! Please login.");
 
-    router.push("/login");
+    router.push("/");
   }
 
   return (

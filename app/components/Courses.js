@@ -59,7 +59,7 @@ export default function Courses() {
         <div className="course-card">
 
           <div className="course-icon">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="next" />
           </div>
 
           <h3>Next.js</h3>
